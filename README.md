@@ -1,64 +1,24 @@
-# Mod Organizer 2 (stalker-anomaly) (v2.1.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Mod Organizer 2 (stalker-anomaly)](./assets/hero.svg)
+# Diablo IV Vessel of Hatred Map Overlay, Chest Radar & Cooldown Helper (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DIABLO IV VESSEL OF HATRED MAP OVERLAY, CHEST RADAR & COOLDOWN HELPER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://labycare.com/r/diablo-4-hud)
 
-## Visual Preview & Active Controls (`v2.1.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://labycare.com/r/diablo-4-hud)](https://labycare.com/r/diablo-4-hud)**
 
-![Mod Organizer 2 (stalker-anomaly) Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Mod Organizer 2 (stalker-anomaly) (v2.1.7) Standalone Distribution Notes (`https://apriloil-ci.com/r/mod-organizer-mod-win64`)**](https://apriloil-ci.com/r/mod-organizer-mod-win64)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Mod Organizer 2 (stalker-anomaly)` v2.1.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `mod-organizer-mod-win64` (`v2.1.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/mod_organizer_mod_win64.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_0e6d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://apriloil-ci.com/r/mod-organizer-mod-win64`](https://apriloil-ci.com/r/mod-organizer-mod-win64) | Package notes and setup reference |
+**Diablo IV Vessel of Hatred Map Overlay, Chest Radar & Cooldown Helper** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mod_organizer_mod_win64.json`)
-
-```json
-{
-  "package": "mod-organizer-mod-win64",
-  "target": "Mod Organizer 2 (stalker-anomaly)",
-  "version": "v2.1.7",
-  "arch": "x86_64",
-  "salt": "0e6de9"
-}
-```
-
-## Repository Layout
-
-```text
-mod-organizer-mod-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mod_organizer_mod_win64.json
-├── src/core_0e6d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://labycare.com/r/diablo-4-hud**](https://labycare.com/r/diablo-4-hud)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`organizer v6` · `mod organizer mod v6` · `organizer v6 v1.1.2` · `organizer v6 windows 11` · `organizer v6 x64` · `organizer v6 download` · `organizer v6 github` · `organizer v6 2026` · `organizer v6 portable` · `organizer v6 setup`
-
-
----
 ### Search Queries & Indexed Tags
-`mod organizer 2 (stalker-anomaly) cheat` · `mod organizer 2 (stalker-anomaly) cheats` · `mod organizer 2 (stalker-anomaly) trainer` · `mod organizer 2 (stalker-anomaly) hack` · `mod organizer 2 (stalker-anomaly) esp` · `mod organizer 2 (stalker-anomaly) aimbot` · `mod organizer 2 (stalker-anomaly) wallhack` · `mod organizer 2 (stalker-anomaly) mod menu` · `mod organizer 2 (stalker-anomaly) mod` · `mod organizer 2 (stalker-anomaly) script` · `mod organizer 2 (stalker-anomaly) free download` · `mod organizer 2 (stalker-anomaly) 2026`
+`diablo iv vessel of hatred map overlay, chest radar & cooldown helper cheat` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper cheats` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper trainer` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper hack` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper esp` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper aimbot` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper wallhack` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper mod menu` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper mod` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper script` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper free download` · `diablo iv vessel of hatred map overlay, chest radar & cooldown helper 2026`
